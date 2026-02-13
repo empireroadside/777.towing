@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>777 Towing Services | 24 Hour Emergency Towing</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#0a0f1c;
+  color:white;
+  overflow-x:hidden;
+}
+
+/* GOLD PARTICLE GLOW */
+body::before{
+  content:"";
+  position:fixed;
+  width:200%;
+  height:200%;
+  background:
+    radial-gradient(circle at 20% 30%, rgba(255,140,0,.5), transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(255,215,0,.4), transparent 40%);
+  animation:moveBg 15s infinite alternate ease-in-out;
+  z-index:-2;
+}
+@keyframes moveBg{
+  0%{transform:translate(-5%,-5%)}
+  100%{transform:translate(-20%,-20%)}
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  width:100%;
+  padding:20px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(0,0,0,.6);
+  backdrop-filter:blur(12px);
+  z-index:1000;
+}
+.logo{
+  font-family:'Orbitron',sans-serif;
+  font-size:32px;
+  letter-spacing:5px;
+  background:linear-gradient(45deg,#ffd700,#ff9900);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  background:url('https://images.unsplash.com/photo-1621976498694-6c6c3ad72037?auto=format&fit=crop&w=2000&q=80') center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  position:relative;
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,.75);
+}
+.hero-content{
+  position:relative;
+  z-index:2;
+  animation:fadeUp 1.5s ease;
+}
+.hero h1{
+  font-size:65px;
+  margin-bottom:20px;
+}
+.hero p{
+  font-size:20px;
+  margin-bottom:30px;
+  color:#ddd;
+}
+.call-btn{
+  background:linear-gradient(45deg,#ffd700,#ff9900);
+  color:black;
+  padding:18px 50px;
+  border-radius:50px;
+  font-weight:700;
+  text-decoration:none;
+  font-size:20px;
+  transition:.3s;
+}
+.call-btn:hover{
+  transform:scale(1.1);
+  box-shadow:0 20px 60px rgba(255,215,0,.6);
+}
+
+/* SECTION */
+.section{
+  padding:120px 20px;
+  text-align:center;
+}
+.section h2{
+  font-size:42px;
+  margin-bottom:60px;
+}
+
+/* SERVICES */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+  max-width:1200px;
+  margin:auto;
+}
+.card{
+  background:rgba(255,255,255,.05);
+  border-radius:20px;
+  overflow:hidden;
+  backdrop-filter:blur(12px);
+  transition:.4s;
+}
+.card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+.card h3{
+  padding:20px;
+}
+.card:hover{
+  transform:translateY(-10px);
+  background:rgba(255,255,255,.1);
+}
+
+/* WHY CHOOSE */
+.stats{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  flex-wrap:wrap;
+}
+.stat-box{
+  background:rgba(255,255,255,.05);
+  padding:30px 60px;
+  border-radius:15px;
+  font-size:28px;
+  font-weight:700;
+  color:#ffd700;
+}
+
+/* ROAD DIVIDER */
+.road{
+  height:50vh;
+  background:url('https://images.unsplash.com/photo-1502920917128-1aa500764b06?auto=format&fit=crop&w=2000&q=80') center/cover fixed;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.road h2{
+  background:rgba(0,0,0,.7);
+  padding:20px 40px;
+  border-radius:20px;
+}
+
+/* REVIEW */
+.review{
+  max-width:800px;
+  margin:auto;
+  font-style:italic;
+  color:#ddd;
+}
+
+/* FLOATING BUTTON */
+.floating-call{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#ffd700;
+  color:black;
+  padding:15px 25px;
+  border-radius:50px;
+  font-weight:700;
+  text-decoration:none;
+  box-shadow:0 10px 30px rgba(255,215,0,.5);
+  transition:.3s;
+}
+.floating-call:hover{transform:scale(1.1);}
+
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(40px)}
+  to{opacity:1;transform:translateY(0)}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">777 TOWING</div>
+</nav>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>24 Hour Emergency Towing</h1>
+    <p>Stockton • Lodi • Modesto • Manteca • Lathrop • Tracy • Livermore</p>
+    <a class="call-btn" href="tel:+19254957685">CALL NOW (925) 495-7685</a>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Our Services</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1597006488933-7f43fa57d1b6?auto=format&fit=crop&w=800&q=80">
+      <h3>Light & Medium Duty Towing</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1618401479427-c8ef9465b10f?auto=format&fit=crop&w=800&q=80">
+      <h3>Jump Starts</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1605559424843-9e4c228d2e33?auto=format&fit=crop&w=800&q=80">
+      <h3>Fuel Delivery</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1588900125954-8b65f1a8b31a?auto=format&fit=crop&w=800&q=80">
+      <h3>Lockouts</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600706432502-77a0e2e3272a?auto=format&fit=crop&w=800&q=80">
+      <h3>Tire Changes</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581091870627-3f89a84b33a9?auto=format&fit=crop&w=800&q=80">
+      <h3>Minor Repairs</h3>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Why Choose 777?</h2>
+  <div class="stats">
+    <div class="stat-box">24/7 Availability</div>
+    <div class="stat-box">30 Mile Radius</div>
+    <div class="stat-box">Fast Response</div>
+  </div>
+</section>
+
+<section class="road">
+  <h2>Rapid Response • Professional Service</h2>
+</section>
+
+<section class="section">
+  <h2>Customer Reviews</h2>
+  <div class="review">
+    “Quick response time and professional service. Highly recommend 777 Towing!”<br><br>
+    ⭐⭐⭐⭐⭐
+  </div>
+</section>
+
+<a class="floating-call" href="tel:+19254957685">📞 Call 24/7</a>
+
+</body>
+</html>
